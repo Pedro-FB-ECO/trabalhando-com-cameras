@@ -1,3 +1,4 @@
+import { defineCustomElements } from '@ionic/pwa-elements/loader';
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 
@@ -10,3 +11,4 @@ root.render(
     <App />
   </React.StrictMode>,
 );
+defineCustomElements(window);
